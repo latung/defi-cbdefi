@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "defi-cbdefi",
     "public": "dist",
     "ignore": [
       "firebase.json",
